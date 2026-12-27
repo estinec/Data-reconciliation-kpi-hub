@@ -1,0 +1,265 @@
+{
+  "seed": 42,
+  "generated_at": "2026-12-27T03:44:42.514392+00:00",
+  "counts": {
+    "stores": 10,
+    "products": 50,
+    "pos_clean_rows": 15000,
+    "pos_dirty_rows": 15025,
+    "shipments_rows": 900,
+    "inventory_rows": 6000
+  },
+  "feed_sla": {
+    "expected_arrival_at": "2026-12-02T08:00:00+00:00",
+    "actual_arrival_at": "2026-12-02T13:30:00+00:00",
+    "is_late_feed": true
+  },
+  "injected_rule_counts": {
+    "ERR_DUP_TXN": 25,
+    "ERR_MISSING_STORE": 20,
+    "ERR_NEGATIVE_QTY": 20,
+    "ERR_UOM_MISMATCH": 15
+  },
+  "affected_record_rules": {
+    "POS-001018": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-003468": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-005434": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-013014": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-004756": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-010463": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-002812": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-011806": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-010041": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-013972": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-001639": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-003236": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-013176": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-006455": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-005159": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-009078": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-001083": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-004292": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-004725": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-006087": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-006223": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-002166": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-013142": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-013786": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-006603": [
+      "ERR_DUP_TXN"
+    ],
+    "POS-010869": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-008048": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-010103": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-005394": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-003922": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-013235": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-008508": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-006210": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-004233": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-013546": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-001663": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-004549": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-008403": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-003814": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-014186": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-010986": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-012543": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-000525": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-012466": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-010419": [
+      "ERR_MISSING_STORE"
+    ],
+    "POS-001021": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-011118": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-002905": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-007636": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-013975": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-008877": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-011252": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-001395": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-003149": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-003486": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-009428": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-005962": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-009084": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-008995": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-005938": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-007321": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-007092": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-004716": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-009610": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-001588": [
+      "ERR_NEGATIVE_QTY"
+    ],
+    "POS-012902": [
+      "ERR_UOM_MISMATCH"
+    ],
+    "POS-013675": [
+      "ERR_UOM_MISMATCH"
+    ],
+    "POS-010256": [
+      "ERR_UOM_MISMATCH"
+    ],
+    "POS-014212": [
+      "ERR_UOM_MISMATCH"
+    ],
+    "POS-006315": [
+      "ERR_UOM_MISMATCH"
+    ],
+    "POS-004742": [
+      "ERR_UOM_MISMATCH"
+    ],
+    "POS-008349": [
+      "ERR_UOM_MISMATCH"
+    ],
+    "POS-000904": [
+      "ERR_UOM_MISMATCH"
+    ],
+    "POS-009343": [
+      "ERR_UOM_MISMATCH"
+    ],
+    "POS-010639": [
+      "ERR_UOM_MISMATCH"
+    ],
+    "POS-012614": [
+      "ERR_UOM_MISMATCH"
+    ],
+    "POS-012446": [
+      "ERR_UOM_MISMATCH"
+    ],
+    "POS-012829": [
+      "ERR_UOM_MISMATCH"
+    ],
+    "POS-001822": [
+      "ERR_UOM_MISMATCH"
+    ],
+    "POS-008419": [
+      "ERR_UOM_MISMATCH"
+    ]
+  }
+}
